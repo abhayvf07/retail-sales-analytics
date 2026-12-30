@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+data/
+outputs/
+*.csv
+*.db
+*.sqlite*
+*.joblib
+.env*
+.streamlit/secrets.toml

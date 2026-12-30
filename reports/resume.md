@@ -1,5 +1,0 @@
-# Resume Bullets
-
-- Built an automated Python and SQLite retail analytics pipeline over `1,017,209` Rossmann records (`45,812` cleaned store-days across `50` stores and `942` dates), writing `10` SQL queries (`LAG`, `RANK`, `LEFT JOIN`) that reconciled `250,843,188` total sales with zero discrepancy and identified a `184`-day coverage gap across `7` stores.
-- Trained and audited a leakage-free `scikit-learn` linear regression pipeline on `36,362` historical store-days and evaluated `9,450` held-out store-days against a 7-day lag baseline, lowering MAE from `2,078.77` to `955.44` (`-54.0%`) and RMSE from `3,077.76` to `1,367.68` (`-55.6%`) across automated verification checks.
-- Delivered a local 4-tab Streamlit dashboard backed by SQLite with dynamic store, store-type, promotion, and date filters, surfacing store-level MAE diagnostics (up to `2,301.73`), Monday open-day peak averages (`7,902.13`), and promotional vs. regular open-day revenue differences (`7,931.56` vs. `5,557.24`) as observational associations.
